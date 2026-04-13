@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+
+            thead{
+            background-color: blueviolet;
+        color: whitesmoke;}
+
+        th, td{
+            border: 1px solid #ddd;
+            padding: 10px 5px;
+        }
+
+        tbody tr:nth-child(even){
+            background-color: #f2f2f2;
+        }
+        tfoot{
+            background-color: #ddd;
+            font-weight: bold;
+            color: chocolate;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Occupation</th>
+            <th>City</th>
+            <th>Country</th>
+            <th>Email</th>
+            <th>Phone</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Blessing</td>
+            <td>25</td>
+            <td>Male</td>
+            <td>Software Engineer</td>
+            <td>New York</td>
+            <td>USA</td>
+            <td>john.doe@example.com</td>
+            <td>+1 234 567 8900</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Jane Smith</td>
+            <td>30</td>
+            <td>Female</td>
+            <td>Data Scientist</td>
+            <td>London</td>
+            <td>UK</td>
+            <td>jane.smith@example.com</td>
+            <td>+44 123 456 7890</td>
+        </tr>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>S/N</th>
+                    <th>Product Name</th>
+                    <th>Price NGR</th>
+                    <!-- <th>Product Id</th> -->
+                </tr>
+                </thead>
+            <tbody>
+                
+                <tr>
+                    <td>1</td>
+                    <td>Laptop</td>
+                    <td>₦150,000</td>
+                    <!-- <td>PRD001</td> -->
+
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Smartphone</td>
+                    <td>₦80,000</td>
+                    <!-- <td>PRD002</td> -->
+                </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total </td>
+                        <td>₦230,000</td>
+                    </tr>
+                </tfoot>
+            </table>
+     <br><br>
+
+
+
+    <table>
+        <tr>
+           <th>S/N</th> 
+           <th>Name</th> 
+           <th>Age</th> 
+           <th>Gender</th> 
+           <th>Occupation</th> 
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Blessing</td>
+            <td>25</td>
+            <td>Male</td>
+            <td>Software Engineer</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>kobi</td>
+            <td>1</td>
+            <td>male</td>
+            <td>Student</td>
+        </tr>
+        important tags in table, thead, tbody and tfoot
+         <table border="3">
+            <thead>
+                <tr>
+                    <th>S/N</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Income</th>
+                </tr>
+
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>blessing</td>
+                    <td>30</td>
+                    <td>₦150,000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>kobi</td>
+                    <td>1</td>
+                    <td>₦0</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Chika</td>
+                    <td>25</td>
+                    <td>₦100,000</td>
+                </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total Income</td>
+                        <td>₦250,000</td>
+                    </tr>
+
+                </tfoot>
+                <table>
+                <tr style="background-color: blue; color: white;">
+                    <th>Names</th>
+                    <th>Subjects</th>
+                </tr>
+                <tr>
+                    <td rowspan="3">Adamma</td>
+                    <td>Mathematics</td>
+                </tr>
+                <tr>
+                    <td>Physics</td>
+                </tr>
+                <tr>
+                    <td>Chemistry</td>
+                </tr>
+                </table>
+       </table> 
+
+</body>
+
+</html>

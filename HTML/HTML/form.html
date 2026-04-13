@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form & input</title>
+</head>
+<body>
+   <form>
+         <!-- text -->
+        <label for="fullname">FULLNAME</label>
+        <input type="text" name="" id="fullname" placeholder="ENTER YOUR FULLNAME"><br>
+
+          <!-- email -->
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="bless@gmail.com"><br>
+
+            <!-- password -->
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="********"><br>
+
+        <!-- age -->
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter your age"><br>
+
+         <!-- DOB -->
+        <label for="dob">Date Of Birth</label>
+        <input type="date" id="dob"><br>
+
+           <!-- datetime -->
+        <label for="datetime">Meeting Time </label>
+          <input 
+          type="datetime-local" id="datetime"><br>
+
+
+            <!-- select -->
+          <label for="framework">Preferred Framework</label>
+            <select id="framework">
+                <option value="">Select an option</option>
+                <option value="react">React</option>
+                <option value="angular">Angular</option>
+                <option value="vue">Vue</option>
+                <option value="svelte">Svelte</option>
+            </select><br>
+
+                 <!-- Radio -->
+            <label for="gender">Gender</label><br>
+
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+            
+           
+            <input type="radio" name="gender" id="female">
+             <label for="female">Female</label>
+
+             <!-- alternative method -->
+             <label>
+                <input type="radio" name="gender" id="other"> Other
+             </label> <br>
+             <!-- <label>
+                <input type="radio" name="gender" id="male"> Male
+             </label> <br> -->
+
+
+              <!-- checkbox -->
+             <label for="skills">Technical Skills</label> <br>
+                
+             <input 
+                type="checkbox" name="skills" 
+                id="html"> 
+                <label for="html">HTML</label>
+
+                <input 
+                type="checkbox" name="skills"
+                 id="css">
+                 <label for="css">CSS</label><br>
+
+                 <!-- alternative approch -->
+
+                 <label>
+                    <input type="checkbox" name="skills" id="javascript"> JavaScript
+                 </label><br>
+
+
+
+                     <button type="submit">Submit</button>
+
+                     <button type="reset">Reset</button>
+   </form>
+</body>
+</html>

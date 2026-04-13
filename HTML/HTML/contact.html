@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            border-bottom: 1px solid #ccc;
+            display: flex;
+            justify-content: space-between;
+            background-color: blueviolet;
+            padding: 1rem;
+            /* align-items: center; */
+        }
+        header ul {
+            display: flex;
+            gap: 2rem;
+        }
+
+        header li{
+            list-style: none;
+        }
+        header li a{
+            text-decoration: none;
+        }
+
+        h1 {
+            font-size: larger; 
+
+        }
+        h1,a{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    <nav>
+        <ul>
+            <li><a href="#contact-info">Contact Information</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#contact-form">Contact Form</a></li>
+        </ul>
+    </nav>
+    </header>
+    
+    <!-- content section -->
+    <section>
+        <h1>Contact Information</h1>
+        <p>You can reach us through the following channels:</p>
+        <ul>
+            <li>Email: info@ensgdigitalacademy.com</li>
+            <li>Phone: +234 803 123 4567</li>
+            <li>Address: 123 Innovation Avenue, Tech Park, Lagos, Nigeria</li>
+    </section>
+    
+    <section>
+        <h1>Introduction</h1>
+        <p>Welcome to the ENSG Digital Academy contact page. Here you can find all the necessary information to get in touch with us.</p>
+    </section>
+
+    <section>
+        <h1>Contact Form</h1>
+        <p>If you have any questions or inquiries, please fill out the form below and we will get back to you as soon as possible.</p>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Your full name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="@example.com" required><br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" placeholder="Your message here..."></textarea><br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Features</h2>
+        <div style="display: flex; gap: 1rem;">
+            <article>
+                <h3>feat 1</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit?</p>
+
+            </article>
+
+            <article>
+                <h3>feat 2</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit?</p>
+
+            </article>
+
+            <article>
+                <h3>feat 3</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit?</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2>FAQ</h2>
+        <details>
+            <summary>Why Work With Us</summary>
+            <p>
+                We are committed to providing high-quality digital education and support to our students. Our experienced instructors, comprehensive curriculum, and supportive learning environment make us a great choice for anyone looking to enhance their digital skills and knowledge. We also offer career services and job placement assistance to help our students succeed in the tech industry.
+             </p>
+            </p>
+        </details>
+
+        <details>
+            <summary>Why Work With Us</summary>
+            <p>
+                We are committed to providing high-quality digital education and support to our students. Our experienced instructors, comprehensive curriculum, and supportive learning environment make us a great choice for anyone looking to enhance their digital skills and knowledge. We also offer career services and job placement assistance to help our students succeed in the tech industry.
+             </p>
+            </p>
+        </details>
+    </section> <br><br>
+
+    <footer>
+        <p>&copy; 2026 ENSG Digital Academy. All rights reserved. 
+            <a href="mailto:info@ensgdigitalacademy.com">Contact Us</a> 
+    </footer>
+</body>
+</html>
